@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="IMERSÃO DEVOPS - aprenda Linux, Docker, AWS, Terraform, Kubernetes, CI/CD e Cloud em projetos reais.">
+    <title>IMERSÃO DEVOPS | Do zero ao deploy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="navbar" aria-label="Navegação principal">
+            <div class="nav-container container">
+                <a href="#home" class="nav-brand" aria-label="IMERSÃO DEVOPS">
+                    <span class="brand-icon">◌</span>
+                    <span class="brand-text">Imersão<span class="brand-accent"> DevOps</span></span>
+                </a>
+
+                <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <div class="nav-menu" id="navMenu">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#aprendizado" class="nav-link">Aprendizado</a>
+                    <a href="#projeto-final" class="nav-link">Projeto</a>
+                    <a href="#publico" class="nav-link">Para quem</a>
+                    <a href="#resultados" class="nav-link">Resultados</a>
+                    <a href="#jornada" class="nav-link">Jornada</a>
+                    <a href="#cadastro" class="nav-link nav-button">Quero participar</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home" class="hero section-hero">
+            <div class="hero-bg" aria-hidden="true">
+                <div class="hero-orb orb-one"></div>
+                <div class="hero-orb orb-two"></div>
+                <div class="hero-grid"></div>
+            </div>
+
+            <div class="container hero-layout">
+                <div class="hero-content reveal">
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span>
+                        <span>Imersão 2026</span>
+                    </div>
+
+                    <h1 class="hero-title">IMERSÃO DEVOPS</h1>
+
+                    <p class="hero-subtitle">Do zero ao deploy: aprenda a construir, containerizar, automatizar e colocar aplicações em produção.</p>
+
+                    <p class="hero-copy">
+                        A Imersão DevOps foi criada para transformar teoria em prática. Você vai aprender a criar ambientes, automatizar pipelines e entregar aplicações com foco em performance, segurança e confiabilidade.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#cadastro" class="btn btn-primary btn-cta">QUERO PARTICIPAR</a>
+                        <a href="#aprendizado" class="btn btn-outline">Ver currículo</a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-value">Linux</span>
+                            <span class="stat-label">Fundamentos</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat">
+                            <span class="stat-value">Docker</span>
+                            <span class="stat-label">Containers</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat">
+                            <span class="stat-value">AWS</span>
+                            <span class="stat-label">Cloud</span>
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="hero-panel reveal">
+                    <div class="panel-header">
+                        <span class="panel-eyebrow">Fluxo de entrega</span>
+                        <span class="live-tag">Live Track</span>
+                    </div>
+
+                    <div class="panel-title">Pipeline DevOps</div>
+
+                    <div class="pipeline-list">
+                        <div class="pipeline-row">
+                            <span class="pipeline-icon">01</span>
+                            <div>
+                                <span class="pipeline-label">Código</span>
+                                <span class="pipeline-status">Aplicação + versionamento</span>
+                            </div>
+                        </div>
+
+                        <div class="pipeline-row">
+                            <span class="pipeline-icon">02</span>
+                            <div>
+                                <span class="pipeline-label">GitHub</span>
+                                <span class="pipeline-status">Branches e pull requests</span>
+                            </div>
+                        </div>
+
+                        <div class="pipeline-row">
+                            <span class="pipeline-icon">03</span>
+                            <div>
+                                <span class="pipeline-label">Docker</span>
+                                <span class="pipeline-status">Build e execução de containers</span>
+                            </div>
+                        </div>
+
+                        <div class="pipeline-row">
+                            <span class="pipeline-icon">04</span>
+                            <div>
+                                <span class="pipeline-label">Kubernetes / AWS</span>
+                                <span class="pipeline-status">Entrega em produção</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tech-stack-panel">
+                        <span class="tech-stack-title">Stack na prática</span>
+                        <div class="stack-pills">
+                            <span>Docker</span>
+                            <span>Kubernetes</span>
+                            <span>Terraform</span>
+                            <span>CI/CD</span>
+                            <span>AWS</span>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <section id="aprendizado" class="section section-light">
+            <div class="container">
+                <div class="section-header centered reveal">
+                    <span class="section-tag">Currículo</span>
+                    <h2 class="section-title">O que você vai aprender?</h2>
+                    <p class="section-desc">Uma jornada prática para dominar a base tecnológica e os processos de entrega de software em ambientes modernos.</p>
+                </div>
+
+                <div class="learning-grid">
+                    <article class="lesson-card reveal">
+                        <div class="lesson-card-head">
+                            <span class="lesson-icon">⌘</span>
+                            <h3>Linux</h3>
+                        </div>
+                        <ul class="feature-list">
+                            <li>Terminal Linux</li>
+                            <li>Processos</li>
+                            <li>Arquivos e permissões</li>
+                            <li>Usuários e grupos</li>
+                            <li>SSH</li>
+                            <li>Redes</li>
+                            <li>Administração básica</li>
+                        </ul>
+                    </article>
+
+                    <article class="lesson-card reveal">
+                        <div class="lesson-card-head">
+                            <span class="lesson-icon">G</span>
+                            <h3>Git e GitHub</h3>
+                        </div>
+                        <ul class="feature-list">
+                            <li>Git</li>
+                            <li>Repositórios</li>
+                            <li>Branches</li>
+                            <li>Commits</li>
+                            <li>Merge</li>
+                            <li>Pull Requests</li>
+                            <li>Fluxo profissional</li>
+                        </ul>
+                    </article>
+
+                    <article class="lesson-card reveal">
+                        <div class="lesson-card-head">
+                            <span class="lesson-icon">⬡</span>
+                            <h3>Docker</h3>
+                        </div>
+                        <ul class="feature-list">
+                            <li>Containers</li>
+                            <li>Imagens</li>
+                            <li>Dockerfile</li>
+                            <li>Docker Compose</li>
+                            <li>Volumes</li>
+                            <li>Networks</li>
+                            <li>Registry e boas práticas</li>
+                        </ul>
+                    </article>
+
+                    <article class="lesson-card reveal">
+                        <div class="lesson-card-head">
+                            <span class="lesson-icon">☁</span>
+                            <h3>AWS</h3>
+                        </div>
+                        <ul class="feature-list">
+                            <li>Conceitos de Cloud</li>
+                            <li>IAM</li>
+                            <li>VPC</li>
+                            <li>Subnets</li>
+                            <li>Security Groups</li>
+                            <li>EC2</li>
+                            <li>S3, ECR, ECS, Load Balancer e CloudWatch</li>
+                        </ul>
+                    </article>
+
+                    <article class="lesson-card reveal">
+                        <div class="lesson-card-head">
+                            <span class="lesson-icon">◇</span>
+                            <h3>Kubernetes</h3>
+                        </div>
+                        <ul class="feature-list">
+                            <li>Arquitetura Kubernetes</li>
+                            <li>Cluster</li>
+                            <li>Control Plane</li>
+                            <li>Nodes</li>
+                            <li>Pods</li>
+                            <li>Deployments</li>
+                            <li>Services, ConfigMaps, Secrets, Namespaces e Volumes</li>
+                            <li>Kubernetes local com Kind</li>
+                            <li>Deploy de aplicações</li>
+                        </ul>
+                    </article>
+
+                    <article class="lesson-card reveal">
+                        <div class="lesson-card-head">
+                            <span class="lesson-icon">T</span>
+                            <h3>Terraform</h3>
+                        </div>
+                        <ul class="feature-list">
+                            <li>Infrastructure as Code</li>
+                            <li>Providers</li>
+                            <li>Resources</li>
+                            <li>Variables</li>
+                            <li>Outputs</li>
+                            <li>Modules</li>
+                            <li>State</li>
+                            <li>Provisionamento AWS</li>
+                        </ul>
+                    </article>
+
+                    <article class="lesson-card reveal">
+                        <div class="lesson-card-head">
+                            <span class="lesson-icon">⇄</span>
+                            <h3>CI/CD</h3>
+                        </div>
+                        <ul class="feature-list">
+                            <li>Integração contínua</li>
+                            <li>Entrega contínua</li>
+                            <li>Pipelines</li>
+                            <li>Build</li>
+                            <li>Testes</li>
+                            <li>Docker Build</li>
+                            <li>Push para Registry</li>
+                            <li>Deploy automático</li>
+                        </ul>
+                    </article>
+
+                    <article class="lesson-card reveal">
+                        <div class="lesson-card-head">
+                            <span class="lesson-icon">◍</span>
+                            <h3>Observabilidade</h3>
+                        </div>
+                        <ul class="feature-list">
+                            <li>Logs</li>
+                            <li>Métricas</li>
+                            <li>Monitoramento</li>
+                            <li>Health Checks</li>
+                            <li>Diagnóstico de aplicações</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="projeto-final" class="section section-project">
+            <div class="container project-layout">
+                <div class="section-header left reveal">
+                    <span class="section-tag">Projeto final</span>
+                    <h2 class="section-title">Projeto Final</h2>
+                    <p class="section-desc">Você vai construir uma aplicação completa e levá-la até um ambiente de produção com as melhores práticas de entrega contínua.</p>
+                    <p class="section-copy">
+                        Ao longo da imersão, o foco será aprender fazendo. Cada etapa será conectada a um objetivo concreto: versionar código, criar imagens, publicar artefatos, provisionar infraestrutura, configurar pipelines e escalar a solução em ambientes reais.
+                    </p>
+                    <a href="#cadastro" class="btn btn-primary btn-small">QUERO PARTICIPAR</a>
+                </div>
+
+                <div class="flow-wrapper reveal">
+                    <div class="flow-title">Fluxo do projeto</div>
+                    <div class="flow-line">
+                        <div class="flow-step">
+                            <span>Código</span>
+                        </div>
+                        <div class="flow-arrow">↓</div>
+                        <div class="flow-step">
+                            <span>GitHub</span>
+                        </div>
+                        <div class="flow-arrow">↓</div>
+                        <div class="flow-step">
+                            <span>Docker</span>
+                        </div>
+                        <div class="flow-arrow">↓</div>
+                        <div class="flow-step">
+                            <span>Container Registry</span>
+                        </div>
+                        <div class="flow-arrow">↓</div>
+                        <div class="flow-step">
+                            <span>CI/CD</span>
+                        </div>
+                        <div class="flow-arrow">↓</div>
+                        <div class="flow-step">
+                            <span>AWS</span>
+                        </div>
+                        <div class="flow-arrow">↓</div>
+                        <div class="flow-step">
+                            <span>ECS / Kubernetes</span>
+                        </div>
+                        <div class="flow-arrow">↓</div>
+                        <div class="flow-step">
+                            <span>Load Balancer</span>
+                        </div>
+                        <div class="flow-arrow">↓</div>
+                        <div class="flow-step">
+                            <span>Aplicação em produção</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="publico" class="section section-dark">
+            <div class="container">
+                <div class="section-header centered reveal">
+                    <span class="section-tag">Para quem é a imersão?</span>
+                    <h2 class="section-title">Quem pode participar</h2>
+                    <p class="section-desc">A Imersão foi desenhada para acelerar a jornada de pessoas que querem crescer e entender como a entrega de software funciona no mundo moderno.</p>
+                </div>
+
+                <div class="audience-grid">
+                    <article class="audience-card reveal">
+                        <span class="audience-icon">01</span>
+                        <h3>Pessoas iniciando em DevOps</h3>
+                    </article>
+                    <article class="audience-card reveal">
+                        <span class="audience-icon">02</span>
+                        <h3>Desenvolvedores</h3>
+                    </article>
+                    <article class="audience-card reveal">
+                        <span class="audience-icon">03</span>
+                        <h3>Analistas de dados</h3>
+                    </article>
+                    <article class="audience-card reveal">
+                        <span class="audience-icon">04</span>
+                        <h3>Engenheiros de dados</h3>
+                    </article>
+                    <article class="audience-card reveal">
+                        <span class="audience-icon">05</span>
+                        <h3>Profissionais de infraestrutura</h3>
+                    </article>
+                    <article class="audience-card reveal">
+                        <span class="audience-icon">06</span>
+                        <h3>Profissionais de Cloud</h3>
+                    </article>
+                    <article class="audience-card reveal">
+                        <span class="audience-icon">07</span>
+                        <h3>Estudantes de tecnologia</h3>
+                    </article>
+                    <article class="audience-card reveal">
+                        <span class="audience-icon">08</span>
+                        <h3>Pessoas que querem migrar para DevOps</h3>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="resultados" class="section section-light">
+            <div class="container">
+                <div class="section-header centered reveal">
+                    <span class="section-tag">Resultados</span>
+                    <h2 class="section-title">O que o aluno vai conseguir fazer?</h2>
+                </div>
+
+                <div class="result-grid">
+                    <article class="result-card reveal">
+                        <span class="result-icon">▣</span>
+                        <h3>Containerizar aplicações</h3>
+                        <p>Aprender a criar imagens Docker e executar aplicações em containers.</p>
+                    </article>
+                    <article class="result-card reveal">
+                        <span class="result-icon">▥</span>
+                        <h3>Criar infraestrutura</h3>
+                        <p>Provisionar infraestrutura utilizando Terraform.</p>
+                    </article>
+                    <article class="result-card reveal">
+                        <span class="result-icon">☁</span>
+                        <h3>Trabalhar com Cloud</h3>
+                        <p>Criar e configurar recursos na AWS.</p>
+                    </article>
+                    <article class="result-card reveal">
+                        <span class="result-icon">◈</span>
+                        <h3>Orquestrar containers</h3>
+                        <p>Executar aplicações utilizando Kubernetes.</p>
+                    </article>
+                    <article class="result-card reveal">
+                        <span class="result-icon">◎</span>
+                        <h3>Criar pipelines</h3>
+                        <p>Automatizar build, testes e deploy.</p>
+                    </article>
+                    <article class="result-card reveal">
+                        <span class="result-icon">↯</span>
+                        <h3>Publicar aplicações</h3>
+                        <p>Levar uma aplicação do código até um ambiente acessível aos usuários.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="jornada" class="section section-jornada">
+            <div class="container">
+                <div class="section-header centered reveal">
+                    <span class="section-tag">Jornada</span>
+                    <h2 class="section-title">Jornada da imersão</h2>
+                </div>
+
+                <div class="journey-line reveal">
+                    <div class="journey-step">
+                        <span class="journey-label">Fundamentos</span>
+                    </div>
+                    <div class="journey-arrow">↓</div>
+                    <div class="journey-step">
+                        <span class="journey-label">Linux + Git</span>
+                    </div>
+                    <div class="journey-arrow">↓</div>
+                    <div class="journey-step">
+                        <span class="journey-label">Docker</span>
+                    </div>
+                    <div class="journey-arrow">↓</div>
+                    <div class="journey-step">
+                        <span class="journey-label">AWS</span>
+                    </div>
+                    <div class="journey-arrow">↓</div>
+                    <div class="journey-step">
+                        <span class="journey-label">Terraform</span>
+                    </div>
+                    <div class="journey-arrow">↓</div>
+                    <div class="journey-step">
+                        <span class="journey-label">Kubernetes</span>
+                    </div>
+                    <div class="journey-arrow">↓</div>
+                    <div class="journey-step">
+                        <span class="journey-label">CI/CD</span>
+                    </div>
+                    <div class="journey-arrow">↓</div>
+                    <div class="journey-step">
+                        <span class="journey-label">Projeto Final</span>
+                    </div>
+                    <div class="journey-arrow">↓</div>
+                    <div class="journey-step">
+                        <span class="journey-label">Deploy</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="diferenciais" class="section section-differentials">
+            <div class="container two-col-layout">
+                <div class="section-header left reveal">
+                    <span class="section-tag">Diferenciais</span>
+                    <h2 class="section-title">Por que fazer esta imersão?</h2>
+                    <p class="section-desc">Você vai sair com uma visão prática de como aplicações são entregues em ambientes modernos e como colaborar em uma cultura DevOps.</p>
+                </div>
+
+                <div class="differentials-list reveal">
+                    <div class="diff-row">
+                        <span class="diff-check">✓</span>
+                        <span>Aprendizado prático</span>
+                    </div>
+                    <div class="diff-row">
+                        <span class="diff-check">✓</span>
+                        <span>Projetos reais</span>
+                    </div>
+                    <div class="diff-row">
+                        <span class="diff-check">✓</span>
+                        <span>Cloud AWS</span>
+                    </div>
+                    <div class="diff-row">
+                        <span class="diff-check">✓</span>
+                        <span>Docker</span>
+                    </div>
+                    <div class="diff-row">
+                        <span class="diff-check">✓</span>
+                        <span>Kubernetes</span>
+                    </div>
+                    <div class="diff-row">
+                        <span class="diff-check">✓</span>
+                        <span>Terraform</span>
+                    </div>
+                    <div class="diff-row">
+                        <span class="diff-check">✓</span>
+                        <span>CI/CD</span>
+                    </div>
+                    <div class="diff-row">
+                        <span class="diff-check">✓</span>
+                        <span>Infraestrutura como código</span>
+                    </div>
+                    <div class="diff-row">
+                        <span class="diff-check">✓</span>
+                        <span>Deploy de aplicações</span>
+                    </div>
+                    <div class="diff-row">
+                        <span class="diff-check">✓</span>
+                        <span>Conhecimentos utilizados no mercado</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tecnologias" class="section section-tech">
+            <div class="container">
+                <div class="section-header centered reveal">
+                    <span class="section-tag">Tecnologias</span>
+                    <h2 class="section-title">Stack da imersão</h2>
+                </div>
+
+                <div class="tech-grid reveal">
+                    <span class="tech-badge">Linux</span>
+                    <span class="tech-badge">Git</span>
+                    <span class="tech-badge">GitHub</span>
+                    <span class="tech-badge">Docker</span>
+                    <span class="tech-badge">Docker Compose</span>
+                    <span class="tech-badge">AWS</span>
+                    <span class="tech-badge">EC2</span>
+                    <span class="tech-badge">ECS</span>
+                    <span class="tech-badge">ECR</span>
+                    <span class="tech-badge">S3</span>
+                    <span class="tech-badge">VPC</span>
+                    <span class="tech-badge">Terraform</span>
+                    <span class="tech-badge">Kubernetes</span>
+                    <span class="tech-badge">Kind</span>
+                    <span class="tech-badge">CI/CD</span>
+                    <span class="tech-badge">Nginx</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section cta-section">
+            <div class="container">
+                <div class="cta-panel reveal">
+                    <div>
+                        <span class="section-tag">Próxima turma</span>
+                        <h2 class="section-title">Pronto para começar sua jornada em DevOps?</h2>
+                        <p class="section-desc">Inscreva-se e entre no universo de containers, cloud, automação e entrega contínua com uma rota prática para produção.</p>
+                    </div>
+                    <div class="cta-actions">
+                        <a href="#cadastro" class="btn btn-primary">QUERO FAZER PARTE DA IMERSÃO</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cadastro" class="section section-form">
+            <div class="container form-layout">
+                <div class="form-copy reveal">
+                    <span class="section-tag">Cadastro</span>
+                    <h2 class="section-title">Cadastre-se para participar</h2>
+                    <p class="section-desc">Preencha seus dados e receba as informações sobre a próxima turma, conteúdos, calendário e materiais de apoio.</p>
+                    <div class="form-benefits">
+                        <div class="benefit-row">
+                            <span class="benefit-icon">✓</span>
+                            <span>Conteúdo prático e orientado a projetos</span>
+                        </div>
+                        <div class="benefit-row">
+                            <span class="benefit-icon">✓</span>
+                            <span>Contato com a equipe da imersão</span>
+                        </div>
+                        <div class="benefit-row">
+                            <span class="benefit-icon">✓</span>
+                            <span>Fluxo de aprendizagem focado em produção</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-wrapper reveal">
+                    <form id="leadForm" novalidate>
+                        <div class="form-field">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" required autocomplete="name">
+                        </div>
+
+                        <div class="form-field">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" required autocomplete="email">
+                        </div>
+
+                        <div class="form-field">
+                            <label for="telefone">Telefone</label>
+                            <input type="tel" id="telefone" name="telefone" required autocomplete="tel">
+                        </div>
+
+                        <div class="form-field">
+                            <label for="profissao">Profissão</label>
+                            <input type="text" id="profissao" name="profissao" required autocomplete="organization-title">
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-form">QUERO ME CADASTRAR</button>
+
+                        <p class="form-disclaimer">Seus dados serão utilizados apenas para contato sobre a Imersão DevOps.</p>
+
+                        <div class="form-status" id="formStatus" aria-live="polite"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <span class="brand-icon">◌</span>
+                <span class="brand-text">Imersão<span class="brand-accent"> DevOps</span></span>
+            </div>
+            <p class="footer-copy">© 2026 Imersão DevOps — Aprenda na prática</p>
+            <div class="footer-stack">
+                <span class="stack-tag">Linux</span>
+                <span class="stack-tag">Docker</span>
+                <span class="stack-tag">Kubernetes</span>
+                <span class="stack-tag">AWS</span>
+                <span class="stack-tag">Terraform</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
